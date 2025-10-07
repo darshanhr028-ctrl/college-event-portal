@@ -1,0 +1,515 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    min-height: 100vh;
+}
+
+nav {
+    background: linear-gradient(90deg, #232b43 0%, #00b894 100%);
+    color: #fff;
+    padding: 1.5em 0.5em 1em 0.5em;
+    box-shadow: 0 4px 12px #00b89430;
+    text-align: center;
+}
+
+nav h1 {
+    margin: 0 0 0.5em 0;
+    font-size: 2.2em;
+    letter-spacing: 1px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #232b43, #00b894);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 2em;
+    justify-content: center;
+    align-items: center;
+}
+
+nav li {
+    display: inline-block;
+    position: relative;
+}
+
+.nav-big-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #00b894 60%, #00cec9 100%);
+    color: #111 !important;
+    font-size: 1.25em !important;
+    font-weight: bold !important;
+    border: none;
+    border-radius: 40px;
+    padding: 0.7em 2em;
+    margin: 0 0.5em;
+    box-shadow: 0 2px 8px #00b89477;
+    transition: background 0.3s, color 0.3s, transform 0.15s, box-shadow 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: 1px;
+    outline: none;
+    position: relative;
+}
+
+.nav-big-btn:hover,
+nav a.nav-big-btn.active {
+    background: linear-gradient(90deg, #00cec9 0%, #00b894 100%);
+    color: #fff !important;
+    box-shadow: 0 4px 16px #00b894cc;
+    transform: scale(1.07);
+}
+
+.nav-notify-badge {
+    position: absolute;
+    top: -12px;
+    right: 12px;
+    background: #e84118;
+    color: #fff;
+    font-size: 0.88em;
+    font-weight: bold;
+    border-radius: 50%;
+    min-width: 28px;
+    min-height: 28px;
+    line-height: 28px;
+    text-align: center;
+    box-shadow: 0 2px 8px #e8411855;
+    z-index: 3;
+    border: 2px solid #fff;
+    pointer-events: none;
+}
+
+nav a:not(.nav-big-btn) {
+    background: none;
+    color: #fff;
+    border-radius: 40px;
+    padding: 0.2em 0.8em;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:not(.nav-big-btn):hover {
+    color: #00b894;
+    background: rgba(0, 184, 148, 0.13);
+    box-shadow: 0 2px 8px #00b89480;
+}
+
+/* College Banner Styles */
+.college-banner {
+    background: linear-gradient(90deg, #6c3483 0%, #a259d9 100%);
+    color: #fff;
+    text-align: center;
+    padding: 2em 1em 1.5em 1em;
+    margin: 0 auto;
+    box-shadow: 0 4px 16px #a259d980;
+    border-radius: 0 0 24px 24px;
+    max-width: 900px;
+    font-size: 1.1em;
+    letter-spacing: 0.5px;
+}
+
+.college-logo {
+    display: block;
+    margin: 0 auto 1em auto;
+    max-width: 130px;
+    max-height: 130px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px #a259d980;
+    background: #fff;
+    padding: 8px;
+}
+
+.college-title {
+    font-size: 3em;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 0.1em;
+    letter-spacing: 2px;
+    line-height: 1.1em;
+}
+
+.college-subtitle {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 0.4em;
+    line-height: 1.2em;
+}
+
+.hit-title {
+    color: #421162;
+    font-weight: bold;
+    font-size: 1em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.college-banner p {
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: 500;
+    line-height: 1.4em;
+}
+
+/* Home/Updates/Event boxes: dark card with blue/teal left border */
+#homeDefault,
+#updates,
+.event {
+    background: #222 !important;
+    color: #fff !important;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #00b89422, 0 2px 8px #232b4333;
+    margin-bottom: 2em;
+    border-left: 7px solid #00b894;
+}
+
+#homeDefault h2,
+#updates h2,
+.event h4 {
+    color: #00cec9 !important;
+}
+
+/* Event name highlight and size */
+.event h4 {
+    font-size: 1.55em !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px;
+    text-shadow: 0 2px 8px #00b89433, 0 1px 2px #181818;
+    background: linear-gradient(90deg, #00cec9 20%, #0984e3 100%);
+    color: #fff !important;
+    padding: 0.18em 0.7em;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#homeDefault p,
+.event p {
+    color: #b2bec3;
+}
+
+section {
+    display: none;
+    padding: 2em;
+    max-width: 600px;
+    margin: 2em auto;
+    background: #181818;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #00b89422, 0 2px 8px #232b4333;
+    position: relative;
+    animation: fadeIn 0.8s;
+    color: #fff;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section.active {
+    display: block;
+}
+
+form {
+    margin-top: 1.2em;
+}
+
+form input,
+form select,
+form textarea,
+form button {
+    margin-top: 1em;
+    width: 100%;
+    padding: 0.8em 1em;
+    border: 1.5px solid #00b894;
+    border-radius: 8px;
+    font-size: 1.05em;
+    background: #232323;
+    color: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #00cec9;
+    box-shadow: 0 0 0 2px #00b89441;
+    outline: none;
+}
+
+form button,
+.fancy-btn {
+    background: linear-gradient(90deg, #00b894, #00cec9);
+    color: #111;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    border-radius: 40px;
+    padding: 0.8em 2.2em;
+    margin: 0 0.5em 0.5em 0;
+    box-shadow: 0 2px 12px #00b89433;
+    transition: background 0.3s, box-shadow 0.3s, transform 0.15s;
+}
+
+form button:hover,
+.fancy-btn:hover {
+    background: linear-gradient(90deg, #00cec9, #00b894);
+    box-shadow: 0 4px 16px #00b89444;
+    transform: scale(1.08);
+}
+
+.fancy-logout-btn {
+    position: fixed;
+    right: 35px;
+    bottom: 35px;
+    padding: 0.9em 2.6em;
+    z-index: 999;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #232b43 0%, #00b894 100%);
+    color: #fff;
+    font-size: 1.22em;
+    font-weight: bold;
+    box-shadow: 0 4px 18px #00b89433;
+    cursor: pointer;
+    transition: background 0.3s, box-shadow 0.3s, transform 0.15s;
+}
+
+.fancy-logout-btn:hover {
+    background: linear-gradient(90deg, #00b894 0%, #232b43 100%);
+    box-shadow: 0 8px 26px #00b89433;
+    transform: scale(1.09);
+}
+
+hr {
+    border: none;
+    border-top: 2px dashed #00b894;
+    margin: 2em 0;
+}
+
+.update-card {
+    background: #232323;
+    border-left: 8px solid #00b894;
+    padding: 1em 1.2em;
+    border-radius: 10px;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px #00b89422;
+    font-size: 1.05em;
+    position: relative;
+    color: #fff;
+}
+
+.update-date {
+    position: absolute;
+    top: 1em;
+    right: 1.2em;
+    color: #00b894;
+    font-size: 0.95em;
+    font-weight: bold;
+}
+
+#organizerPanel,
+#dashboardContent {
+    margin-top: 2em;
+    background: #232323;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00b89444;
+    padding: 1.5em;
+    color: #fff;
+}
+
+.big-success {
+    text-align: center;
+    font-size: 2em;
+    color: #00b894;
+    margin: 2em 0;
+    font-weight: bold;
+    animation: fadeIn 1s;
+}
+
+#welcomeDetails {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 75vh;
+}
+
+.welcome-details-box {
+    margin: 2em auto;
+    background: #232323;
+    border: 2.5px solid #00b894;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px #00b89444;
+    max-width: 430px;
+    padding: 2em 1.5em 2.5em 1.5em;
+    text-align: center;
+    animation: fadeIn 1s;
+    color: #fff;
+}
+
+.welcome-details-box h2 {
+    margin-bottom: 1em;
+    color: #00cec9;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.welcome-details-info {
+    font-size: 1.18em;
+    margin-bottom: 2em;
+}
+
+.welcome-details-label {
+    color: #00cec9;
+    font-weight: 600;
+    margin-right: 0.5em;
+}
+
+.welcome-details-value {
+    color: #fff;
+    font-weight: 600;
+    background: #181818;
+    border-radius: 8px;
+    padding: 0.2em 0.7em;
+    margin-left: 0.5em;
+    display: inline-block;
+}
+
+#welcomeOkBtn {
+    background: linear-gradient(90deg, #00b894, #00cec9);
+    color: #111;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 40px;
+    padding: 0.7em 2.2em;
+    cursor: pointer;
+    margin-top: 1.4em;
+    box-shadow: 0 2px 12px #00b89433;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+#welcomeOkBtn:hover {
+    background: linear-gradient(90deg, #00cec9, #00b894);
+    box-shadow: 0 4px 16px #00b89444;
+}
+
+.volunteer-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1em 0;
+    background: #232323;
+    box-shadow: 0 2px 8px #00b89422;
+    color: #fff;
+}
+
+.volunteer-table th,
+.volunteer-table td {
+    border: 1px solid #00b894;
+    padding: 0.7em;
+    text-align: center;
+}
+
+.volunteer-table th {
+    background: #181818;
+    color: #00cec9;
+    font-weight: bold;
+}
+
+.volunteer-table tr:nth-child(even) {
+    background: #242d2d;
+}
+
+.branch-table-title {
+    color: #00cec9;
+    margin-top: 2em;
+    font-size: 1.3em;
+    text-align: left;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Our Team Footer Styles (smaller, compact, subtle) */
+.project-footer {
+    margin-top: 2em;
+    padding: 0.7em 1em 0.5em 1em;
+    background: linear-gradient(90deg, #232b43 0%, #00b894 100%);
+    color: #fff;
+    text-align: center;
+    font-size: 1em;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -2px 8px #00b89450;
+    width: 330px;
+    min-width: 170px;
+    max-width: 94vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.project-footer h3 {
+    margin: 0 0 0.7em 0;
+    font-weight: bold;
+    font-size: 1.09em;
+    letter-spacing: 1px;
+}
+
+.project-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.project-footer li {
+    margin: 0.25em 0;
+    font-weight: 500;
+    font-size: 0.97em;
+}
+
+@media (max-width: 700px) {
+    section {
+        padding: 1em;
+        max-width: 97vw;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.6em;
+        align-items: center;
+    }
+
+    nav h1 {
+        font-size: 1.5em;
+    }
+
+    .college-title {
+        font-size: 2em;
+    }
+
+    .college-subtitle {
+        font-size: 1.2em;
+    }
+
+    #logoutBtn.fancy-logout-btn {
+        right: 12px;
+        bottom: 12px;
+        padding: 0.8em 1.6em;
+        font-size: 1em;
+    }
+
+    .project-footer {
+        padding: 0.7em 0.6em 0.5em 0.6em;
+        width: 99vw;
+    }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>Event Management Portal</h1>
+        <ul>
+            <li><a href="#" onclick="secureShowSection('home')">Home</a></li>
+            <li><a href="#" onclick="secureShowSection('updates')">Updates</a></li>
+            <li><a href="#" onclick="secureShowSection('events')">Events</a></li>
+            <li id="adminNav" style="display:none;"><a href="#" onclick="secureShowSection('adminDashboard')">Admin
+                    Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="college-banner" id="collegeBanner">
+        <img src="college-logo.png" alt="College Logo" class="college-logo">
+        <div class="college-title">
+            S. J. P. N. TRUST’S
+        </div>
+        <div class="college-subtitle">
+            <span class="hit-title">HIRASUGAR INSTITUTE OF TECHNOLOGY, NIDASOSHI-591236</span>
+        </div>
+        <p>
+            Accredited at ‘A+' Grade by NAAC & NBA<br>
+            Programmes Accredited by NBA: <b>CSE</b> & <b>ECE</b>
+        </p>
+    </div>
+
+    <section id="home" class="active">
+        <div id="homeDefault">
+            <h2>Welcome!</h2>
+            <p>This portal connects Event Organizers with Student Volunteers.</p>
+            <div id="homeBtns">
+                <button class="fancy-btn" onclick="secureShowSection('login')">Login</button>
+                <button class="fancy-btn" id="registerBtn" onclick="secureShowSection('register')">Register</button>
+            </div>
+        </div>
+    </section>
+    <section id="welcomeDetails" style="display:none;">
+        <!-- Welcome details will be injected here -->
+    </section>
+    <section id="updates" style="display:none;">
+        <h2>Updates & Notifications</h2>
+        <div id="updatesList"></div>
+    </section>
+    <section id="login" style="display:none;">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <input type="text" id="loginUSN" placeholder="USN" required><br>
+            <input type="password" id="loginPassword" placeholder="Password" required><br>
+            <button class="fancy-btn" type="submit">Login</button>
+        </form>
+    </section>
+    <section id="register" style="display:none;">
+        <h2>Register</h2>
+        <form id="registerForm">
+            <input type="text" id="registerName" placeholder="Name" required><br>
+            <input type="text" id="registerUSN" placeholder="USN" required><br>
+            <input type="password" id="registerPassword" placeholder="Password" required><br>
+            <label for="registerBranch">Branch:</label>
+            <select id="registerBranch" required>
+                <option value="">Select Branch</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="ME">ME</option>
+            </select><br>
+            <input type="text" id="registerMobile" placeholder="Mobile Number" required><br>
+            <button class="fancy-btn" type="submit">Register</button>
+        </form>
+    </section>
+    <section id="events" style="display:none;">
+        <h2>Upcoming Events</h2>
+        <div id="eventList"></div>
+        <div id="organizerPanel" style="display:none;">
+            <h3>Create New Event</h3>
+            <form id="eventForm">
+                <input type="text" id="eventName" placeholder="Event Name" required><br>
+                <input type="date" id="eventDate" required><br>
+                <textarea id="eventDesc" placeholder="Description" required></textarea><br>
+                <button type="submit">Create Event</button>
+            </form>
+        </div>
+    </section>
+    <section id="eventDetail" style="display:none;">
+        <!-- Dynamically populated -->
+    </section>
+    <section id="dashboard" style="display:none;">
+        <h2>Dashboard</h2>
+        <div id="dashboardContent"></div>
+    </section>
+    <section id="adminDashboard" style="display:none;">
+        <h2>Admin Dashboard</h2>
+        <div id="adminContent"></div>
+        <button class="fancy-btn" id="clearAllDataBtn" style="margin-top:2em;">Clear All Registration Data</button>
+    </section>
+    <button id="logoutBtn" class="fancy-logout-btn" style="display:none;" onclick="logout()">Logout</button>
+    <footer class="project-footer">
+        <h3>Project Members</h3>
+        <ul>
+            <li>Ritika B Aparadh</li>
+            <li>Laxmi K Lakkar</li>
+            <li>Darshan S Halappanavar</li>
+            <li>Nagabhushan M Mathapati</li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
